@@ -1,0 +1,7 @@
+{
+  "name": "ativa-veiculos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo do site da Ativa Veículos (Rio Grande, RS), feito a partir do template CarHub",
+  "scripts": { "start": "node servidor.mjs" }
+}

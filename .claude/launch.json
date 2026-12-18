@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "ativa-veiculos", "runtimeExecutable": "node", "runtimeArgs": ["servidor.mjs"], "port": 5181 }
+  ]
+}

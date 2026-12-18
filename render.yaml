@@ -1,0 +1,7 @@
+# Blueprint do Render: site estático, publica só os arquivos do site.
+services:
+  - type: web
+    name: ativa-veiculos
+    runtime: static
+    buildCommand: rm -rf dist && mkdir dist && cp -r index.html css js img dist/
+    staticPublishPath: ./dist
