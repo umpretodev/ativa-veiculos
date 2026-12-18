@@ -378,7 +378,7 @@ function telaVender() {
   const anoMax = new Date().getFullYear() + 1;
   tela.innerHTML = `<div class="largura bloco estreita"><h1>Venda ou troque seu carro</h1>
     <p>Ao enviar, o WhatsApp abre com a mensagem pronta. Nada fica salvo neste site.</p>
-    <form id="vender" class="campos">
+    <form id="vender" class="campos cartao-form">
       <label><span>Seu nome</span><input name="nome" required autocomplete="name"></label>
       <label><span>Marca e modelo</span><input name="modelo" required placeholder="Ex.: Honda Fit 1.5 EX"></label>
       <div class="par"><label><span>Ano do modelo</span><input name="ano" type="number" inputmode="numeric" min="1950" max="${anoMax}" required></label>
